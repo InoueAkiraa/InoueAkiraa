@@ -1,9 +1,22 @@
 <p align="left">
-  Olá meu nome é Akira, estou cursando Ciência da Computação no perídodo Matutino na Universidade Anhanguera Uniderp e estagiando como desenvolvedor desde Maio de 2022, atualmente eu trabalho com Desenvolvimento Web, utilizando a linguagem CSharp no Back-end e SQL Server como banco de dados, já cheguei a trabalhar com Delphi 11 e FireBirdSQL.
+Sou Engenheiro de Software .NET C# com experiência em desenvolvimento de aplicações web e mobile, atuei em projetos para setores essenciais como saneamento básico, educação e trânsito. Tenho vivência sólida em arquitetura limpa, APIs RESTful, bancos de dados relacionais (Oracle, SQL Server, PostgreSQL) e não relacionais (MongoDB), além de frameworks modernos como Angular, React, JQuery, Xamarin e MAUI. Meu foco sempre foi entregar soluções escaláveis, seguras e de alto impacto para os clientes.
+
+Ao longo da minha trajetória, me destaquei por contribuir na evolução de sistemas críticos, trabalhando em equipes ágeis com Scrum e apoiando a melhoria contínua dos processos. Sempre busquei manter uma postura colaborativa, seja apoiando colegas no desenvolvimento técnico, seja no relacionamento direto com clientes e áreas de negócio.
+
+Na EOS Systems, atuo em vários projetos simultâneos voltados ao setor de saneamento, onde ajudei a estruturar soluções escaláveis, aplicando CQRS, MediatR, programação assíncrona (async/await) e boas práticas de DevOps, garantindo performance e confiabilidade em aplicações de grande volume de dados.
+
+Na SAEINFO Informática, participei da evolução de uma plataforma educacional que atendia diretamente docentes e gestores, criando novas funcionalidades, implementando melhorias em usabilidade e reforçando a performance de aplicações web e mobile. Antes disso, na Inovvati, exerci papel de liderança como Team Leader dos trainees, conduzindo entregas em equipe com Scrum e fortalecendo a cultura de boas práticas de desenvolvimento.
+
+Meu objetivo é continuar expandindo minha atuação como Engenheiro de Software, aprofundando práticas de arquitetura, desenvolvimento ágil e liderança técnica. Busco contribuir cada vez mais para ambientes de alta performance, sempre com foco em qualidade, inovação e impacto positivo nos negócios.
+
+Sinta-se a vontade para entrar em contato através do meu e-mail ou whatsapp.
+
+E-mail: akiraij@hotmail.com
+Whatsapp: +55 67 99229-1578
 </p>
 
 <p align="left">
-  🖥️  Linguagens: C#, HTML (BootStrap 4), CSS, JAVA SCRIPT (React e JQuery), SQL e Delphi 11 </strong>
+  🖥️  Linguagens: C#, HTML (BootStrap 4), CSS, JQuery, Angular, React, SQL e Delphi 11 </strong>
 </p>
 
 <p align="left">
@@ -18,7 +31,7 @@
   <a href="#" alt="Gmail">
   <img src="https://img.shields.io/badge/-Gmail-FF0000?style=flat-square&labelColor=FF0000&logo=gmail&logoColor=white&link=jrakirag@gmail.com" /></a>
 
-  <a href="https://br.linkedin.com/in/renato-akira-inoue-junior-3a0845215" alt="Linkedin">
+  <a href="https://www.linkedin.com/in/inoueakiraa/" alt="Linkedin">
   <img src="https://img.shields.io/badge/-Linkedin-0e76a8?style=flat-square&logo=Linkedin&logoColor=white&link=https://br.linkedin.com/in/renato-akira-inoue-junior-3a0845215" /></a>
 
   <a href="https://www.instagram.com/akira.ij" alt="Instagram">
